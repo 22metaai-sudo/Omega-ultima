@@ -1,0 +1,9 @@
+{
+  "name": "Copy of 2OMEGA-ASI NEXUS",
+  "description": "ASI Souveraine. Simulation de scénarios mondiaux, flux de données temps réel, et intelligence évolutive.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
